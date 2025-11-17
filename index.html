@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SynapCore - Consultoria em Observabilidade</title>
+    <style>
+        /* --- CSS Reset Básico --- */
+        body, h1, h2, h3, p { margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+        body { background-color: #111; color: #e0e0e0; }
+
+        /* --- Bloco 1: Vídeo de Fundo (Hero) --- */
+        .hero {
+            position: relative;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+            overflow: hidden;
+        }
+        /* [IMPORTANTE] Agora aplicado a tag <img> */
+        #bg-video { 
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transform: translate(-50%, -50%);
+            z-index: 1;
+        }
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(19, 31, 51, 0.7); /* Overlay azul-noite (do seu dashboard) */
+            z-index: 2;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 3;
+        }
+        .hero-content h1 {
+            font-size: 3.5rem; /* 56px */
+            font-weight: 800;
+            color: #FFFFFF;
+            margin-bottom: 0.5rem;
+        }
+        .hero-content h2 {
+            font-size: 1.5rem; /* 24px */
+            font-weight: 400;
+            color: #cccccc;
+            margin-bottom: 2rem;
+        }
+
+        /* --- Botões --- */
+        .buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .cta-button, .secondary-button {
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+        .cta-button {
+            background: linear-gradient(90deg, #FF8C00, #F06500); /* Gradiente Laranja */
+            color: white;
+        }
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(255, 140, 0, 0.2);
+        }
+        .secondary-button {
+            background-color: transparent;
+            color: white;
+            border-color: white;
+        }
+        .secondary-button:hover {
+            background-color: white;
+            color: #111;
+        }
+
+        /* --- Bloco 2: Conteúdo (Abaixo da Dobra) --- */
+        .content {
+            background-color: #111111; /* Fundo preto/cinza escuro */
+            padding: 4rem 2rem; /* 64px 32px */
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .content h3 {
+            font-size: 2rem; /* 32px */
+            color: white;
+            border-left: 4px solid #F06500; /* Destaque laranja */
+            padding-left: 10px;
+            margin-bottom: 1.5rem; /* 24px */
+        }
+        .content p {
+            font-size: 1.1rem; /* 18px */
+            line-height: 1.7;
+            color: #b0b0b0;
+            margin-bottom: 2.5rem; /* 40px */
+        }
+        .portfolio-gif {
+            width: 100%;
+            border-radius: 8px;
+            border: 1px solid #333;
+            margin-bottom: 1rem; /* 16px */
+        }
+        .service-list b {
+            color: #e0e0e0;
+            font-size: 1.2rem;
+        }
+        .service-list p {
+            font-size: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        
+        <img src="assets/performance.gif" alt="Dashboard de performance animado" id="bg-video">
+
+        <div class="hero-content">
+            <h1>Seu Zabbix ou Dynatrace está mudo?</h1>
+            <h2>Eu transformo dados técnicos confusos em Dashboards de Valor para o Negócio.</h2>
+            <div class="buttons">
+                <a href="https://wa.me/5511953578991" class="cta-button">(WhatsApp) Fale Comigo Agora</a>
+                <a href="https://www.linkedin.com/in/felipergalvao/" class="secondary-button">Ver Perfil no LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="content">
+        
+        <img src="assets/comparador.gif" alt="Dashboard Comparador de Preços" class="portfolio-gif">
+        <h3>Dashboard "Business Intelligence" (E-commerce)</h3>
+        <p>
+            Uma arquitetura híbrida com robô (Python + Selenium) monitorando preços em tempo real, enviando dados para o Zabbix (Trapper) e disparando alertas no Telegram.
+        </p>
+
+        <h3>Sua equipe de TI está só "apagando incêndios"?</h3>
+        <p>
+            Empresas perdem milhões por lentidão e "alertas falsos". O problema não é a ferramenta, mas a falta de tempo para configurá-la para mostrar o que realmente importa. Se seus dashboards atuais não mostram o impacto no negócio, você não está apenas coletando dados.
+        </t>
+        
+        <h3 class="service-list">Meus Pacotes de Consultoria Rápida</h3>
+        <p>
+            <b>Criação de Dashboards de Valor:</b><br>
+            Desenvolvo seus painéis de KPI, "Semáforos Executivos" (Polystat) e GeoMap em Grafana, Dynatrace ou Zabbix.
+        </p>
+        <p>
+            <b>Otimização de Alertas:</b><br>
